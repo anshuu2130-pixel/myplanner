@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Planner</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="sidebar" class="sidebar">
+
+<div class="sidebar-title">
+MENU
+</div>
+
+<select id="themeSelect">
+
+<option value="green">🌿 Green</option>
+
+<option value="dark">🌙 Dark</option>
+
+<option value="blue">💙 Blue</option>
+
+<option value="pink">🩷 Pink</option>
+
+<option value="lavender">💜 Lavender</option>
+
+<option value="white">🤍 Minimal</option>
+
+</select>
+
+<button id="historyBtn">
+📊 History
+</button>
+
+<button id="settingsMenuBtn">
+⚙ Settings
+</button>
+
+</div>
+
+<div class="planner-container">
+
+<header class="top-bar">
+
+<div class="title-section">
+
+<button id="menuBtn">
+☰
+</button>
+
+<h1>Weekly Planner</h1>
+
+</div>
+
+<div class="profile-section">
+<div class="profile-avatar">D</div>
+<input
+id="profileName"
+class="profile-name-input"
+placeholder="Enter Name">
+
+<button id="resetBtn">
+Reset Week
+</button>
+</div>
+
+</header>
+
+<section class="dashboard-top">
+
+<div class="left-panel">
+
+<div class="panel-card">
+<div class="card-header">
+Start of the week
+</div>
+
+<div class="card-body">
+
+<input
+type="date"
+id="weekStart">
+
+</div>
+</div>
+
+
+</div>
+
+<div class="focus-panel">
+
+<div class="panel-card">
+<div class="card-header">
+Weekly Focus
+</div>
+
+<input
+class="text-input"
+id="focusInput"
+placeholder="Enter focus">
+
+</div>
+
+<div class="panel-card">
+<div class="card-header">
+Reward
+</div>
+
+<input
+class="text-input"
+id="rewardInput"
+placeholder="Enter reward">
+
+</div>
+
+<div class="panel-card">
+<div class="card-header">
+Affirmation
+</div>
+
+<input
+class="text-input"
+id="affirmationInput"
+placeholder="Enter affirmation">
+
+</div>
+
+</div>
+
+<div class="overall-progress">
+
+<div class="card-header">
+Overall Progress
+</div>
+
+<div class="overall-content">
+
+<div id="weeklyChart">
+
+</div>
+
+<div class="overall-donut">
+
+<div id="overallPercent">
+0%
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="habit-tracker">
+
+<div class="card-header">
+Habit Tracker
+</div>
+
+<div class="habit-wrapper">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Habit</th>
+<th>Mon</th>
+<th>Tue</th>
+<th>Wed</th>
+<th>Thu</th>
+<th>Fri</th>
+<th>Sat</th>
+<th>Sun</th>
+<th>%</th>
+</tr>
+
+</thead>
+
+<tbody id="habitBody">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<section
+id="daysContainer"
+class="days-grid">
+
+</section>
+
+</div>
+<div id="resetModal" class="modal">
+
+<div class="modal-box">
+
+<h2>Reset Week?</h2>
+
+<p>
+Do you really want to reset this week's productivity analysis?
+</p>
+
+<div class="modal-buttons">
+
+<button id="cancelReset">
+Cancel
+</button>
+
+<button id="confirmReset">
+Reset
+</button>
+
+</div>
+
+</div>
+
+</div>
+<div id="historyModal" class="modal">
+
+<div class="modal-box">
+
+<h2>History</h2>
+<div id="lifetimeStats"></div>
+
+<div id="historyList">
+
+No history yet
+
+</div>
+
+<div class="modal-buttons">
+
+<button id="closeHistory">
+Close
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
